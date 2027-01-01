@@ -15,6 +15,8 @@ cells = [
 
 At the end it writes a small data file like the one the live page uses. The page itself runs the same model in the visitor's browser, so there is no server to pay for and no photo is uploaded.
 
+**Live page:** https://valginer0.github.io/same-spots/ · **Code:** https://github.com/valginer0/same-spots · **Video:** https://youtu.be/zmLTWkoIVLI
+
 This notebook uses 1,500 animals to stay quick; the writeup's figures come from 3,000, so they differ a little.
 
 *Photos and listings: PetFinder.my. Runs on the free CPU; needs Internet switched on to fetch the model.*"""),
@@ -26,7 +28,7 @@ import numpy as np, pandas as pd, matplotlib.pyplot as plt
 from PIL import Image, ImageOps
 import onnxruntime as ort
 
-ROOT = Path(os.environ.get("PETFINDER_DIR") or next(p for p in glob.glob("/kaggle/input/**/petfinder-adoption-prediction", recursive=True)))
+ROOT = Path(os.environ.get("PETFINDER_DIR") or next(p for d in ("*", "*/*", "*/*/*") for p in glob.glob(f"/kaggle/input/{d}") if p.endswith("/petfinder-adoption-prediction") and os.path.isdir(p + "/train")))
 N = int(os.environ.get("ANIMALS", 1500))          # animals used; more is slower but steadier
 MODEL = "https://huggingface.co/Xenova/dinov2-small/resolve/main/onnx/model_quantized.onnx"   # DINOv2-small, Apache 2.0
 if not Path("dino.onnx").exists(): urllib.request.urlretrieve(MODEL, "dino.onnx")
@@ -156,5 +158,6 @@ print(len(animals), "animals,", round(Path("pool.json").stat().st_size / 1024), 
 *Built with help from an AI coding assistant (Claude).*"""),
 ]
 nb = {"cells": [{"cell_type": k, "id": f"c{i}", "metadata": {}, "source": s.splitlines(True), **({"outputs": [], "execution_count": None} if k == C else {})} for i, (k, s) in enumerate(cells)],
-      "metadata": {"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"}, "language_info": {"name": "python"}}, "nbformat": 4, "nbformat_minor": 5}
+      "metadata": {"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"}, "language_info": {"name": "python"},
+                   "kaggle": {"accelerator": "none", "dataSources": [{"sourceType": "competition", "sourceId": 179593}], "isGpuEnabled": False, "isInternetEnabled": True, "language": "python", "sourceType": "notebook"}}, "nbformat": 4, "nbformat_minor": 5}
 open(sys.argv[1], "w").write(json.dumps(nb, indent=1))

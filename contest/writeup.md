@@ -2,6 +2,8 @@
 
 **In one line:** add a photo of your cat or dog, meet its look-alikes in rescue, help one from RM 15, and share the picture of the pair.
 
+**[Try it](https://valginer0.github.io/same-spots/)** · [Video](https://youtu.be/zmLTWkoIVLI) · [Code](https://github.com/valginer0/same-spots)
+
 ## The problem
 
 Appeals mostly ask them to care about an animal they have never met, and a page of hundreds of waiting animals gives no reason to stop at any one of them.
