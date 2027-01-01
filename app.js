@@ -18,7 +18,7 @@ function start() {
   return ready;
 }
 
-const painted = () => new Promise((r) => requestAnimationFrame(() => setTimeout(r)));
+const painted = () => new Promise((r) => { requestAnimationFrame(() => setTimeout(r)); setTimeout(r, 300); });   // a page in the background never repaints
 
 async function read(file, say, current) {
   let bitmap;
