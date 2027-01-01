@@ -16,7 +16,7 @@ It is aimed at pet owners who are not adopting. They already have a pet, and man
 
 1. The owner chooses a photo of their pet, or tries one of ours.
 2. The page shows three look-alikes who still need sponsors.
-3. The owner helps one with RM 15 once, or RM 45 every three months. In this demonstration no money moves, and the animals' names, needs and sponsor counts are invented.
+3. The owner helps one with RM 15 once, or RM 45 every three months. This is a contest entry, not an official PetFinder.my service: no money moves, and the animals' names, needs and sponsor counts are invented.
 4. They get a picture of the pair, "Same spots", to share or save.
 
 A second tab lets rescuers check that an appeal's photo is not borrowed from another listing.
