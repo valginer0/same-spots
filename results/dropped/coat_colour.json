@@ -1,0 +1,37 @@
+{
+ "weight_0": {
+  "same_species": 0.996,
+  "same_main_colour": 0.533,
+  "colour_overlap": 0.504,
+  "dinov2_similarity": 0.666,
+  "colour_overlap_sd": 0.012
+ },
+ "weight_0.1": {
+  "same_species": 0.996,
+  "same_main_colour": 0.545,
+  "colour_overlap": 0.516,
+  "dinov2_similarity": 0.665,
+  "colour_overlap_sd": 0.012
+ },
+ "weight_0.2": {
+  "same_species": 0.996,
+  "same_main_colour": 0.552,
+  "colour_overlap": 0.521,
+  "dinov2_similarity": 0.662,
+  "colour_overlap_sd": 0.012
+ },
+ "weight_0.3": {
+  "same_species": 0.995,
+  "same_main_colour": 0.552,
+  "colour_overlap": 0.523,
+  "dinov2_similarity": 0.659,
+  "colour_overlap_sd": 0.013
+ },
+ "weight_0.5": {
+  "same_species": 0.994,
+  "same_main_colour": 0.551,
+  "colour_overlap": 0.523,
+  "dinov2_similarity": 0.654,
+  "colour_overlap_sd": 0.013
+ }
+}

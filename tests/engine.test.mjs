@@ -1,0 +1,13 @@
+import test from "node:test"; import assert from "node:assert/strict";
+import { choose, closest, normalise } from "../web/engine.js";
+const v = [[1, 0], [1, .1], [1, .2], [0, 1]].map(normalise);
+const pets = (...taken) => taken.map((t, id) => ({ id, slots: 4, taken: t }));
+test("among near-equal likenesses the least sponsored comes first", () => assert.equal(choose(v[0], v, pets(3, 2, 0, 0))[0].i, 2));
+test("a poor likeness never jumps ahead of a good one", () => assert.equal(choose(v[0], v, pets(3, 3, 3, 0))[0].i, 0));
+test("fully sponsored animals are left out", () => assert.deepEqual(choose(v[0], v, pets(4, 4, 1, 1)).map((x) => x.i), [2, 3]));
+test("no animals left gives an empty list", () => assert.deepEqual(choose(v[0], v, pets(4, 4, 4, 4)), []));
+test("closest finds the same photo", () => assert.equal(closest([v[1]], v).i, 1));
+test("a cat owner is only shown cats", () => assert.deepEqual(choose(v[0], v, pets(0, 0, 0, 0).map((a, i) => ({ ...a, species: i ? "dog" : "cat" })), 3, 0.1, "cat").map((x) => x.i), [0]));
+test("between equals, the animal expected to wait longer comes first", () => assert.equal(choose(v[0], v, pets(0, 0, 0, 0).map((a, i) => ({ ...a, wait: i === 1 ? 0.9 : 0.1 })))[0].i, 1));
+test("a mirrored copy is found through its mirror image", () => { const c = closest([v[3], v[0]], v); assert.equal(c.i, 3); assert.equal(closest([normalise([-1, 0]), v[0]], v.slice(0, 1)).sim, 1); });
+test("a cropped copy is found through the stored close-up", () => assert.equal(closest([v[3]], [v[0], v[1]], [v[2], v[3]]).i, 1));

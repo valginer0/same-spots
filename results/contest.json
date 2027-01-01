@@ -1,0 +1,363 @@
+{
+ "animals": 3000,
+ "dogs": 1668,
+ "mixed_or_domestic": 0.722,
+ "look_alikes": {
+  "random": {
+   "same_species": 0.505,
+   "same_main_colour": 0.275,
+   "same_main_colour_ci95": 0.016,
+   "colour_overlap": 0.251,
+   "same_breed_when_pure": 0.01
+  },
+  "colour_histogram": {
+   "same_species": 0.568,
+   "same_main_colour": 0.363,
+   "same_main_colour_ci95": 0.017,
+   "colour_overlap": 0.322,
+   "same_breed_when_pure": 0.022
+  },
+  "colour_histogram_within_species": {
+   "same_species": 1.0,
+   "same_main_colour": 0.368,
+   "same_main_colour_ci95": 0.017,
+   "colour_overlap": 0.338,
+   "same_breed_when_pure": 0.035
+  },
+  "dinov2_small": {
+   "same_species": 0.995,
+   "same_main_colour": 0.541,
+   "same_main_colour_ci95": 0.018,
+   "colour_overlap": 0.514,
+   "same_breed_when_pure": 0.193
+  }
+ },
+ "same_animal_other_photo": {
+  "chance": {
+   "first": 0.0003
+  },
+  "colour_histogram": {
+   "first": 0.133,
+   "first_ci95": 0.012,
+   "in_top_3": 0.177
+  },
+  "dinov2_small": {
+   "first": 0.507,
+   "first_ci95": 0.018,
+   "in_top_3": 0.604
+  }
+ },
+ "spreading": {
+  "note": "simulation, mean of 4 random splits; room for 2,000 gifts",
+  "500_sponsors": {
+   "always_nearest": {
+    "animals_with_no_sponsor": 0.504,
+    "gifts_beyond_goal": 0.068,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.426,
+    "same_main_colour": 0.522,
+    "mean_similarity": 0.631,
+    "gifts_to_animals_that_waited_31_days": 0.446,
+    "slow_animals_with_no_sponsor": 0.519,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0_wait_0": {
+    "animals_with_no_sponsor": 0.484,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.373,
+    "same_main_colour": 0.525,
+    "mean_similarity": 0.628,
+    "gifts_to_animals_that_waited_31_days": 0.45,
+    "slow_animals_with_no_sponsor": 0.499,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.03_wait_0.3": {
+    "animals_with_no_sponsor": 0.38,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.316,
+    "same_main_colour": 0.521,
+    "mean_similarity": 0.624,
+    "gifts_to_animals_that_waited_31_days": 0.477,
+    "slow_animals_with_no_sponsor": 0.381,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.05_wait_0": {
+    "animals_with_no_sponsor": 0.316,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.27,
+    "same_main_colour": 0.522,
+    "mean_similarity": 0.622,
+    "gifts_to_animals_that_waited_31_days": 0.462,
+    "slow_animals_with_no_sponsor": 0.33,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.05_wait_0.1": {
+    "animals_with_no_sponsor": 0.318,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.268,
+    "same_main_colour": 0.52,
+    "mean_similarity": 0.62,
+    "gifts_to_animals_that_waited_31_days": 0.481,
+    "slow_animals_with_no_sponsor": 0.319,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.05_wait_0.3": {
+    "animals_with_no_sponsor": 0.319,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.268,
+    "same_main_colour": 0.518,
+    "mean_similarity": 0.618,
+    "gifts_to_animals_that_waited_31_days": 0.488,
+    "slow_animals_with_no_sponsor": 0.315,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.1_wait_0": {
+    "animals_with_no_sponsor": 0.216,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.21,
+    "same_main_colour": 0.512,
+    "mean_similarity": 0.609,
+    "gifts_to_animals_that_waited_31_days": 0.472,
+    "slow_animals_with_no_sponsor": 0.222,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.1_wait_0.3": {
+    "animals_with_no_sponsor": 0.209,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.209,
+    "same_main_colour": 0.496,
+    "mean_similarity": 0.598,
+    "gifts_to_animals_that_waited_31_days": 0.504,
+    "slow_animals_with_no_sponsor": 0.175,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.15_wait_0": {
+    "animals_with_no_sponsor": 0.146,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.202,
+    "same_main_colour": 0.512,
+    "mean_similarity": 0.597,
+    "gifts_to_animals_that_waited_31_days": 0.464,
+    "slow_animals_with_no_sponsor": 0.153,
+    "listed_animals_that_waited_31_days": 0.477
+   }
+  },
+  "1500_sponsors": {
+   "always_nearest": {
+    "animals_with_no_sponsor": 0.285,
+    "gifts_beyond_goal": 0.331,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.379,
+    "same_main_colour": 0.523,
+    "mean_similarity": 0.631,
+    "gifts_to_animals_that_waited_31_days": 0.447,
+    "slow_animals_with_no_sponsor": 0.293,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0_wait_0": {
+    "animals_with_no_sponsor": 0.117,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.133,
+    "same_main_colour": 0.518,
+    "mean_similarity": 0.601,
+    "gifts_to_animals_that_waited_31_days": 0.472,
+    "slow_animals_with_no_sponsor": 0.124,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.03_wait_0.3": {
+    "animals_with_no_sponsor": 0.071,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.133,
+    "same_main_colour": 0.525,
+    "mean_similarity": 0.604,
+    "gifts_to_animals_that_waited_31_days": 0.478,
+    "slow_animals_with_no_sponsor": 0.075,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.05_wait_0": {
+    "animals_with_no_sponsor": 0.048,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.133,
+    "same_main_colour": 0.525,
+    "mean_similarity": 0.604,
+    "gifts_to_animals_that_waited_31_days": 0.473,
+    "slow_animals_with_no_sponsor": 0.049,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.05_wait_0.1": {
+    "animals_with_no_sponsor": 0.045,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.133,
+    "same_main_colour": 0.52,
+    "mean_similarity": 0.603,
+    "gifts_to_animals_that_waited_31_days": 0.479,
+    "slow_animals_with_no_sponsor": 0.045,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.05_wait_0.3": {
+    "animals_with_no_sponsor": 0.047,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.133,
+    "same_main_colour": 0.516,
+    "mean_similarity": 0.601,
+    "gifts_to_animals_that_waited_31_days": 0.483,
+    "slow_animals_with_no_sponsor": 0.046,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.1_wait_0": {
+    "animals_with_no_sponsor": 0.014,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.133,
+    "same_main_colour": 0.517,
+    "mean_similarity": 0.595,
+    "gifts_to_animals_that_waited_31_days": 0.471,
+    "slow_animals_with_no_sponsor": 0.019,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.1_wait_0.3": {
+    "animals_with_no_sponsor": 0.013,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.133,
+    "same_main_colour": 0.511,
+    "mean_similarity": 0.589,
+    "gifts_to_animals_that_waited_31_days": 0.483,
+    "slow_animals_with_no_sponsor": 0.018,
+    "listed_animals_that_waited_31_days": 0.477
+   },
+   "slack_0.15_wait_0": {
+    "animals_with_no_sponsor": 0.002,
+    "gifts_beyond_goal": 0.0,
+    "gifts_with_nobody_left": 0.0,
+    "share_taken_by_top_10pct": 0.133,
+    "same_main_colour": 0.506,
+    "mean_similarity": 0.585,
+    "gifts_to_animals_that_waited_31_days": 0.474,
+    "slow_animals_with_no_sponsor": 0.003,
+    "listed_animals_that_waited_31_days": 0.477
+   }
+  }
+ },
+ "gate": {
+  "test_pets": 1588,
+  "test_non_pets": 768,
+  "test_owner_photos": 1500,
+  "owner_cat_dog_mixed_up": 0.0,
+  "owner_photos_wrongly_refused": 0.0007,
+  "pets_wrongly_refused": 0.0013,
+  "non_pets_let_in": 0.0013,
+  "cat_dog_mixed_up": 0.0057,
+  "wild_cats_let_in": 0.18,
+  "wild_cat_photos": 61
+ },
+ "reused_photos": {
+  "honest": 1000,
+  "copied": 150,
+  "difference_hash": {
+   "threshold": 0.781,
+   "honest_photos_flagged": 0.0065,
+   "bordered": 0.04,
+   "cropped": 0.007,
+   "cropped and mirrored": 0.0,
+   "mirrored": 0.0,
+   "recoloured": 0.987,
+   "recompressed": 0.993
+  },
+  "one_look": {
+   "threshold": 0.825,
+   "honest_photos_flagged": 0.0043,
+   "bordered": 0.993,
+   "cropped": 0.987,
+   "cropped and mirrored": 0.92,
+   "mirrored": 1.0,
+   "recoloured": 1.0,
+   "recompressed": 1.0
+  },
+  "photo_and_mirror": {
+   "threshold": 0.831,
+   "honest_photos_flagged": 0.0065,
+   "bordered": 0.993,
+   "cropped": 0.987,
+   "cropped and mirrored": 0.987,
+   "mirrored": 1.0,
+   "recoloured": 1.0,
+   "recompressed": 1.0
+  },
+  "photo_mirror_and_closeups": {
+   "threshold": 0.837,
+   "honest_photos_flagged": 0.0065,
+   "bordered": 1.0,
+   "cropped": 1.0,
+   "cropped and mirrored": 1.0,
+   "mirrored": 1.0,
+   "recoloured": 1.0,
+   "recompressed": 1.0
+  },
+  "unseen_edits_caught": {
+   "corner crop, 70% kept": 0.673,
+   "tight crop, 60% kept": 0.887,
+   "off-centre crop, mirrored": 0.933,
+   "turned 8 degrees": 0.993,
+   "text banner": 0.987,
+   "phone screenshot": 0.88
+  },
+  "honest_test_photos": 465,
+  "honest_test_photos_flagged": 3,
+  "most_alike_honest_pairs": [
+   [
+    "7993a02ee",
+    "5b4a22c83",
+    0.866
+   ],
+   [
+    "9f533475e",
+    "a21f20530",
+    0.855
+   ],
+   [
+    "e7020fa9a",
+    "69b79d62d",
+    0.845
+   ],
+   [
+    "6fc17b073",
+    "ace21b6b1",
+    0.841
+   ],
+   [
+    "c8779a4a1",
+    "69b79d62d",
+    0.84
+   ],
+   [
+    "527071e27",
+    "69b79d62d",
+    0.838
+   ],
+   [
+    "850a43f90",
+    "d48e16ef4",
+    0.836
+   ],
+   [
+    "245b99f60",
+    "2f3d368d3",
+    0.836
+   ]
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "animals": 3000,
+ "dogs": 1668,
+ "mixed_or_domestic": 0.722,
+ "look_alikes": {
+  "random": {
+   "same_species": 0.505,
+   "same_main_colour": 0.275,
+   "colour_overlap": 0.251,
+   "same_breed_when_pure": 0.01
+  },
+  "colour of whole photo": {
+   "same_species": 0.568,
+   "same_main_colour": 0.363,
+   "colour_overlap": 0.322,
+   "same_breed_when_pure": 0.022
+  },
+  "dinov2_small": {
+   "same_species": 0.995,
+   "same_main_colour": 0.541,
+   "colour_overlap": 0.514,
+   "same_breed_when_pure": 0.193
+  },
+  "dinov2 + 0.1 subject colour": {
+   "same_species": 0.995,
+   "same_main_colour": 0.536,
+   "colour_overlap": 0.511,
+   "same_breed_when_pure": 0.194
+  },
+  "dinov2 + 0.2 subject colour": {
+   "same_species": 0.995,
+   "same_main_colour": 0.538,
+   "colour_overlap": 0.511,
+   "same_breed_when_pure": 0.189
+  },
+  "dinov2 + 0.3 subject colour": {
+   "same_species": 0.994,
+   "same_main_colour": 0.537,
+   "colour_overlap": 0.508,
+   "same_breed_when_pure": 0.188
+  },
+  "dinov2 + 0.5 subject colour": {
+   "same_species": 0.993,
+   "same_main_colour": 0.527,
+   "colour_overlap": 0.506,
+   "same_breed_when_pure": 0.176
+  }
+ },
+ "same_animal_other_photo": {
+  "chance": {
+   "first": 0.0003
+  },
+  "colour of whole photo": {
+   "first": 0.133,
+   "in_top_3": 0.177
+  },
+  "dinov2_small": {
+   "first": 0.507,
+   "in_top_3": 0.604
+  },
+  "near_identical_pairs": 0.017
+ }
+}

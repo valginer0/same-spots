@@ -1,0 +1,20 @@
+{
+ "listings": 14993,
+ "rescuers": 5595,
+ "wait_31_days_or_more": 0.497,
+ "auc": {
+  "age_only": {
+   "mean": 0.606,
+   "sd": 0.013
+  },
+  "logistic": {
+   "mean": 0.617,
+   "sd": 0.006
+  },
+  "boosted_trees": {
+   "mean": 0.688,
+   "sd": 0.013
+  }
+ },
+ "top_20pct_really_wait": 0.746
+}

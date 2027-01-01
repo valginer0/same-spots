@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Same Spots</title>
+<meta name="description" content="Add a photo of your cat or dog and meet its look-alikes in rescue. A contest demonstration.">
+<meta property="og:title" content="Same Spots"><meta property="og:description" content="Somewhere, a rescue animal looks like yours."><meta property="og:image" content="https://valginer0.github.io/same-spots/cover.jpg"><meta property="og:url" content="https://valginer0.github.io/same-spots/"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css"></head><body>
+<header><strong>Same Spots</strong><nav><button data-view="find" aria-current="true">Find a look-alike</button><button data-view="check">For rescuers</button></nav></header>
+<main>
+<section id="find">
+  <h1>Somewhere, a rescue animal looks like yours.</h1>
+  <p class="lead">Add a photo of your cat or dog. We'll find its look-alikes waiting in rescue, and you can help one from RM 15.</p>
+  <label class="drop" id="drop"><input type="file" id="photo" accept="image/*"><span>Choose your pet's photo</span></label>
+  <div id="samples"><span>No photo to hand? Try one of these.</span>
+    <button><img src="samples/1.jpg" alt="Use a sample cat"></button><button><img src="samples/2.jpg" alt="Use a sample dog"></button><button><img src="samples/3.jpg" alt="Use another sample dog"></button></div>
+  <p class="quiet">Your photo stays on your device. It is not uploaded.</p>
+  <p id="status" role="status"></p>
+  <div id="tell" class="row left" hidden><button id="isCat">Yes, a cat</button><button id="isDog">Yes, a dog</button></div>
+  <div id="result" hidden>
+    <div class="mine"><img id="mine" alt="Your pet"><p id="intro"></p></div>
+    <ul id="matches"></ul>
+  </div>
+</section>
+<section id="check" hidden>
+  <h1>Is this photo already in use?</h1>
+  <p class="lead">Before a new appeal goes live, its photo is compared with every animal already listed, so nobody can raise money with someone else's picture.</p>
+  <label class="drop" id="dropListing"><input type="file" id="listing" accept="image/*"><span>Choose the listing photo</span></label>
+  <p id="verdict" role="status"></p>
+</section>
+</main>
+<dialog id="pay"><form method="dialog"><h2 id="payTitle"></h2><p id="payText"></p>
+  <fieldset><legend>Your gift</legend><label><input type="radio" name="kind" value="once" checked> RM 15 once</label><label><input type="radio" name="kind" value="season"> RM 45 every three months</label></fieldset>
+  <p class="quiet">Demonstration only. No payment is taken.</p>
+  <div class="row"><button type="button" id="notNow" class="plain">Not now</button><button value="ok" id="confirm">Help with RM 15</button></div></form></dialog>
+<dialog id="thanks"><h2 id="thanksTitle"></h2><canvas id="card" width="1080" height="960" role="img" aria-label="Your pet beside its look-alike"></canvas>
+  <div class="row"><button class="plain" id="close">Close</button><button id="share" hidden>Share</button><a id="save" class="button" download="same-spots.png">Save the picture</a></div></dialog>
+<footer>A contest demonstration. Rescue photos: PetFinder.my. The animals' names, needs and sponsor counts here are invented, and no money moves. Sample pet photos: Oxford-IIIT Pet Dataset, CC BY-SA 4.0.</footer>
+<script type="module" src="app.js"></script></body></html>

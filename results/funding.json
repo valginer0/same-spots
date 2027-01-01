@@ -1,0 +1,70 @@
+{
+ "assumptions": {
+  "visits": 10000,
+  "give_rate": {
+   "low": 0.0025,
+   "middle": 0.005,
+   "high": 0.01,
+   "source": "High = the 1% of non-profit site visitors who become donors or subscribers that Fundraise Up attributes to M+R Benchmarks. Low and middle are our cautious cuts, not measurements."
+  },
+  "gift_rm": {
+   "value": 15,
+   "source": "Our choice of lowest gift. For scale: a 2026 survey put typical Malaysian donations at RM 200-500."
+  },
+  "fees": {
+   "source": "Billplz Basic, as published by its competitor HitPay, checked 5 Dec 2026, plus 8% service tax on the fee",
+   "duitnow_qr": [
+    0.015,
+    0
+   ],
+   "fpx": [
+    0,
+    1.25
+   ],
+   "card_auto": [
+    0.023,
+    1.25
+   ]
+  },
+  "hosting_rm": {
+   "value": 0,
+   "source": "Cloudflare Pages: static files free and unlimited; one file at most 25 MiB, ours is 23.3 MiB"
+  }
+ },
+ "fee_share_of_gift": {
+  "duitnow_qr": {
+   "RM15": 0.016,
+   "RM45": 0.016,
+   "RM180": 0.016
+  },
+  "fpx": {
+   "RM15": 0.09,
+   "RM45": 0.03,
+   "RM180": 0.008
+  },
+  "card_auto": {
+   "RM15": 0.115,
+   "RM45": 0.055,
+   "RM180": 0.032
+  }
+ },
+ "raised_per_10000_visits_rm": {
+  "low": {
+   "givers": 25,
+   "one_gift_after_qr_fee": 369
+  },
+  "middle": {
+   "givers": 50,
+   "one_gift_after_qr_fee": 738
+  },
+  "high": {
+   "givers": 100,
+   "one_gift_after_qr_fee": 1476
+  }
+ },
+ "test_needed": {
+  "question": "does showing look-alikes raise giving from 0.5% to 0.75%?",
+  "visits_per_group": 15581,
+  "note": "80% power, 5% two-sided"
+ }
+}
